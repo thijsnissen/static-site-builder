@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "module": "NodeNext",
+        "target": "ESNext",
+        "strict": true,
+        "noEmitOnError": true,
+        "outDir": "./build",
+        "types": ["node"]
+    },
+    "include": ["main.ts"]
+}

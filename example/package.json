@@ -1,0 +1,21 @@
+{
+    "name": "static-site-builder-example",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "npm run build:css && npm run build:site",
+        "build:site": "node main.ts",
+        "build:css": "tailwindcss -i src/_css/tailwind.css -o src/styles.css --minify",
+        "serve": "serve dist -l 3000"
+    },
+    "dependencies": {
+        "static-site-builder": "file:.."
+    },
+    "devDependencies": {
+        "@tailwindcss/cli": "^4.3.3",
+        "@types/node": "^26.2.0",
+        "serve": "^14.2.8",
+        "tailwindcss": "^4.3.3",
+        "typescript": "^7.0.2"
+    }
+}
