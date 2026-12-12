@@ -1,0 +1,12 @@
+.idea
+.DS_Store
+*.env
+node_modules/
+dist/
+.eslintcache
+.prettiercache
+*.d.ts
+package-lock.json
+work/
+example/src/styles.css
+example/build/
