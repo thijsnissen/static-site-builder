@@ -5,7 +5,7 @@ A static site generator using composable string transformers: Markdown, front ma
 ## Installation
 
 ```sh
-npm install github:thijsnissen/static-site-builder#1.0.0
+npm install github:thijsnissen/static-site-builder#v1.0.0
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ matter, template tags, then Markdown transformation. The `extensions` list selec
 defaulting to `.md`, `.html`, `.txt`, `.css` and `.js`. Other files are copied unchanged, including binary assets. Paths are
 resolved relative to the working directory. The output directory is deleted and recreated on each build.
 
-Template tags execute JavaScript. Only build trusted content. `node:vm` is not a security sandbox.
+Template tags execute JavaScript. Only build trusted content.
 
 ## Example
 
